@@ -1,0 +1,71 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+android:width="108dp"
+android:height="108dp"
+android:viewportWidth="108"
+android:viewportHeight="108">
+
+<!-- Внешний тонкий контур орбиты гироскопа -->
+<path
+    android:fillColor="#00000000"
+    android:strokeColor="#2A444D"
+    android:strokeWidth="1.5"
+    android:pathData="M54,28 A26,26 0 1,1 53.9,28 Z" />
+
+<!-- Наклонная эллиптическая орбита гироскопа 1 -->
+<group
+    android:pivotX="54"
+    android:pivotY="54"
+    android:rotation="-32">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#386670"
+        android:strokeWidth="2.2"
+        android:pathData="M26,54 A28,11 0 1,0 82,54 A28,11 0 1,0 26,54 Z" />
+</group>
+
+<!-- Наклонная эллиптическая орбита гироскопа 2 -->
+<group
+    android:pivotX="54"
+    android:pivotY="54"
+    android:rotation="32">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2A9D8F"
+        android:strokeWidth="2.2"
+        android:pathData="M26,54 A28,11 0 1,0 82,54 A28,11 0 1,0 26,54 Z" />
+</group>
+
+<!-- Задний 3D-слой (приглушённый серо-бирюзовый) -->
+<path
+    android:fillColor="#264653"
+    android:pathData="M41,45 L59,45 A4,4 0 0,1 63,49 L63,67 A4,4 0 0,1 59,71 L41,71 A4,4 0 0,1 37,67 L37,49 A4,4 0 0,1 41,45 Z" />
+
+<!-- Тень между слоями -->
+<path
+    android:fillColor="#660A1014"
+    android:pathData="M44,41 L62,41 A4,4 0 0,1 66,45 L66,63 A4,4 0 0,1 62,67 L44,67 A4,4 0 0,1 40,63 L40,45 A4,4 0 0,1 44,41 Z" />
+
+<!-- Передний 3D-слой (приглушённый бирюзовый) -->
+<path
+    android:fillColor="#2A9D8F"
+    android:pathData="M46,39 L64,39 A4,4 0 0,1 68,43 L68,61 A4,4 0 0,1 64,65 L46,65 A4,4 0 0,1 42,61 L42,43 A4,4 0 0,1 46,39 Z" />
+
+<!-- Силуэт гор (значок галереи/обоев) -->
+<path
+    android:fillColor="#E0F2F1"
+    android:pathData="M46,60 L51,51 L55,56 L58,52 L64,60 Z" />
+
+<!-- Солнце внутри карточки -->
+<path
+    android:fillColor="#80FFDB"
+    android:pathData="M60,46 m-1.8,0 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0" />
+
+<!-- Точки датчиков на орбитах -->
+<path
+    android:fillColor="#56CFE1"
+    android:pathData="M75,38 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+<path
+    android:fillColor="#56CFE1"
+    android:pathData="M33,70 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+</vector>
